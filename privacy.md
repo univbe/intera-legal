@@ -49,7 +49,7 @@ After recording ends and the user provides separate consent for external process
 - Self-reported interest ratings.
 - Aggregated session statistics and interest scores used to generate the report.
 
-Requests are transmitted through a Cloudflare Workers intermediary service and forwarded to the OpenAI API using encrypted HTTPS connections.
+Depending on the build configuration, requests are either transmitted through a Cloudflare Workers intermediary service and forwarded to the OpenAI API, or sent directly to the OpenAI API. In both cases encrypted HTTPS connections are used.
 
 The user's selected age group remains on the device and is not transmitted to OpenAI.
 
