@@ -44,8 +44,8 @@ Intera uses the OpenAI API to identify content categories and generate personali
 
 After recording ends and the user provides separate consent for external processing, the following information may be transmitted:
 
-- Selected screen captures, limited to the analysis sample for individual content items.
-- Content display duration, scrolling or switching information, media type and interaction state such as likes, saves, sending or opening comments.
+- Selected screen captures, limited to the analysis sample for individual content items. Because these captures show what was visible on the screen, they may incidentally contain personal information.
+- Content display duration, scrolling or switching information, media type and interaction state such as likes or visible like state, saves, sending, opening comments or liking comments.
 - Self-reported interest ratings.
 - Aggregated session statistics and interest scores used to generate the report.
 
