@@ -48,12 +48,15 @@ After recording ends and the user provides separate consent for external process
 - Content display duration, scrolling or switching information, media type and interaction state such as likes or visible like state, saves, sending, opening comments or liking comments.
 - Self-reported interest ratings.
 - Aggregated session statistics and interest scores used to generate the report.
+- Report language instructions, which may reflect the application language selected by the user.
 
 Depending on the build configuration, requests are either transmitted through a Cloudflare Workers intermediary service and forwarded to the OpenAI API, or sent directly to the OpenAI API. In both cases encrypted HTTPS connections are used.
 
+OpenAI and Cloudflare may process standard network technical information necessary to handle HTTPS requests, such as IP addresses.
+
 The user's selected age group remains on the device and is not transmitted to OpenAI.
 
-Intera does not intentionally include names, contact information or device identifiers in AI analysis requests. However, personal information may incidentally appear within screen captures.
+Intera does not intentionally include names, contact information or device identifiers in AI analysis request payloads. However, personal information may incidentally appear within screen captures.
 
 Users may decline external processing and discard their recorded session.
 
