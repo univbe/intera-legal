@@ -4,7 +4,7 @@ title: Intera — Privacy Policy
 
 # Intera — Privacy Policy
 
-**Last updated: November 26, 2026**
+**Last updated: December 2, 2026**
 
 ## 1. Introduction
 
@@ -28,7 +28,7 @@ Intera does not record audio or request access to the microphone, camera, contac
 
 ## 3. Screen Recording
 
-Intera uses Apple's ScreenCaptureKit technology to obtain screen frames during user-initiated recording sessions.
+Depending on the iOS version, Intera uses Apple's ScreenCaptureKit technology or a ReplayKit broadcast extension to obtain screen frames during user-initiated recording sessions.
 
 Screen recording begins only after the user provides consent and grants system authorization. Users can stop recording at any time.
 
@@ -44,10 +44,10 @@ Intera uses the OpenAI API to identify content categories and generate personali
 
 After recording ends and the user provides separate consent for external processing, the following information may be transmitted:
 
-- Selected screen captures.
-- Content display duration and interaction information.
+- Selected screen captures, limited to the analysis sample for individual content items.
+- Content display duration, scrolling or switching information, media type and interaction state such as likes, saves, sending or opening comments.
 - Self-reported interest ratings.
-- Aggregated session statistics.
+- Aggregated session statistics and interest scores used to generate the report.
 
 Requests are transmitted through a Cloudflare Workers intermediary service and forwarded to the OpenAI API using encrypted HTTPS connections.
 
@@ -74,7 +74,7 @@ Voluntary data sharing for OpenAI model training is disabled for the API project
 
 ## 6. Local Storage and Data Retention
 
-Selected screen captures are temporarily stored in protected application storage on the user's device.
+Selected screen captures are temporarily stored in protected application storage on the user's device. On iOS, temporary capture transfer files are stored in an access-controlled App Group container shared only between Intera and its recording extension.
 
 Following successful processing, Intera deletes temporary screen captures. If processing is interrupted or a technical error occurs, temporary captures may remain until the unfinished session is recovered, discarded or application data is cleared.
 
@@ -117,6 +117,8 @@ https://www.cloudflare.com/privacypolicy/
 https://expo.dev/privacy
 
 External service providers may process information outside the user's country of residence.
+
+Intera confirms that user data is shared with these providers only under applicable service terms and data-protection commitments that provide the same or equal protection of user data as described in this Privacy Policy and required by Apple's App Review Guidelines.
 
 Intera does not include advertising networks, advertising trackers or third-party behavioral analytics SDKs.
 
